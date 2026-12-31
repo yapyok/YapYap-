@@ -2,6 +2,7 @@ console.log('🔥🔥🔥 YAPYAP INDEX.JS IS RUNNING 🔥🔥🔥');
 
 import fs from 'node:fs';
 import { Bot } from './yapper.js';
+import { registerCatVoice } from './cat-voice.js';
 
 import {
   scanChannel,
@@ -113,6 +114,9 @@ const bot =
   new Bot(TOKEN, {
     ignoreBots: true
   });
+
+// Integrated Yapin Cat voice commands
+registerCatVoice(bot);
 
 console.log('[YapYap] Bot instance created.');
 
