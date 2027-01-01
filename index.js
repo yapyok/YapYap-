@@ -3,7 +3,6 @@ console.log('🔥🔥🔥 YAPYAP INDEX.JS IS RUNNING 🔥🔥🔥');
 import fs from 'node:fs';
 import { Bot } from './yapper.js';
 import { registerCatVoice } from './cat-voice.js';
-import { trackCommunityReward } from './lib/communityReward.js';
 
 import {
   scanChannel,
@@ -240,9 +239,6 @@ bot.on(
       if (!channelId) {
         return;
       }
-
-      // Community rewards only track messages from the configured official server.
-      await trackCommunityReward(bot, msg);
 
       if (
         disabledChannels.has(
